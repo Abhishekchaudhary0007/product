@@ -1,0 +1,70 @@
+@import url(/style/Global.css);
+
+.cover_sofa_img {
+  width: 55%;
+  display: flex;
+  justify-content: center;
+  margin: auto;
+  height: 80vh;
+}
+.d_none{
+  display: none;
+}
+
+.backgroundimg {
+  height: 530px;
+}
+.parent {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; 
+}
+.box {
+  width: calc(33.33% - 14px); 
+}
+.w_31{
+  width: 31%;
+}
+.custom_width {
+  width: 410px;
+}
+.sticky {
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+}
+
+@media screen and (max-width: 450px) {
+  .custom_width {
+    width: -webkit-fill-available;
+  }
+  .img_custom_height {
+    height: auto;
+  }
+  .cover_sofa_img {
+    width: 100%;
+  } 
+  .btn{
+    width: -webkit-fill-available;
+  }
+}
+
+
+@media screen and (min-width: 451px) and (max-width: 768px) {
+  .cover_sofa_img {
+    width: auto;
+    height: 70vh;
+  }
+   .d_none{
+    display: block;
+  }
+
+}
+@media screen and (min-width:320px) and (max-width: 520px) {
+  .w_33 {
+    width: 100%; 
+  }
+  .d_none{
+    display: block;
+  }
+}
